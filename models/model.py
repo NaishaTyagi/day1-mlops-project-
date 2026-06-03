@@ -11,4 +11,5 @@ model = LinearRegression()
 model.fit(X,Y)
 
 joblib.dump(model, 'model.pkl')
-print("model trained and saved as model.pkl3")
+print("model trained, saved as model.pkl3 added to github repos" \
+"")
